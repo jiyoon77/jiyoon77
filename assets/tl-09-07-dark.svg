@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 76" width="600" height="76" role="img" aria-label="XFS Flare: XFS 파일시스템 은닉 영역 탐지 CLI 도구, BoB 15기 팀 과제" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif">
   <text x="104" y="31" text-anchor="end" font-size="14" fill="#9198a1">8월</text>
-  <line x1="128" y1="0" x2="128" y2="26" stroke="#4493f8" stroke-opacity="0.4" stroke-width="1.5"/>
+  <line x1="128" y1="0" x2="128" y2="76" stroke="#4493f8" stroke-opacity="0.4" stroke-width="1.5"/>
   <circle cx="128" cy="26" r="9" fill="#4493f8" fill-opacity="0.15"/>
   <circle cx="128" cy="26" r="4.5" fill="#4493f8"/>
   <text x="156" y="31" font-size="16" font-weight="600" fill="#f0f6fc">XFS Flare</text>
