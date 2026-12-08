@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 76" width="600" height="76" role="img" aria-label="DJI-FlightRecord-Visualizer: DJI Fly 비행 로그 복호화, 2D와 3D 비행 경로 시각화" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif">
+  <text x="104" y="31" text-anchor="end" font-size="14" fill="#59636e">12월</text>
+  <line x1="128" y1="0" x2="128" y2="76" stroke="#0969da" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="128" cy="26" r="9" fill="#0969da" fill-opacity="0.15"/>
+  <circle cx="128" cy="26" r="4.5" fill="#0969da"/>
+  <text x="156" y="31" font-size="16" font-weight="600" fill="#1f2328">DJI-FlightRecord-Visualizer</text>
+  <text x="156" y="55" font-size="14" fill="#59636e">DJI Fly 비행 로그 복호화, 2D와 3D 비행 경로 시각화</text>
+</svg>
